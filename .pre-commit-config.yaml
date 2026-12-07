@@ -20,7 +20,7 @@ repos:
         language: system
         pass_filenames: true
         types: ["python"]
-        exclude: "(tests/|output/|)"
+        exclude: "(tests/|output/|migrations/)"
 
       - id: ruff-check
         name: ruff-check
