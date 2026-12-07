@@ -221,7 +221,7 @@ def generate_records(
     "-options",
 )
 @click.pass_context
-def harvest(
+def harvest(  # noqa: PLR0917
     _ctx: click.Context,
     crawl_name: str,
     config_yaml_file: str,
