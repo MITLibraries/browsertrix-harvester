@@ -23,7 +23,7 @@ class Crawler:
 
     DOCKER_CONTAINER_CONFIG_YAML_FILEPATH = "/browsertrix-harvester/crawl-config.yaml"
 
-    def __init__(
+    def __init__(  # noqa: PLR0917
         self,
         crawl_name: str,
         config_yaml_filepath: str,

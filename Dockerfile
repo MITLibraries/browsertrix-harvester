@@ -16,11 +16,11 @@ WORKDIR /browsertrix-harvester
 #   the base image uses for browsertrix-crawler
 COPY pyproject.toml uv.lock* .python-version ./
 RUN uv venv .venv
-RUN uv sync --frozen --no-dev --no-install-project
+RUN uv sync --locked --no-dev --no-install-project
 
 # NOTE: install with --no-editable, as we'll call it absolutely in the entrypoint
 COPY harvester/ ./harvester/
-RUN uv sync --frozen --no-dev --no-editable
+RUN uv sync --locked --no-dev --no-editable
 
 COPY tests/ ./tests/
 
